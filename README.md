@@ -1,32 +1,38 @@
 # 👤 Personal Website
 
-This is my **personal website**, developed to give a brief introduction about me in a **light, youthful, and informal style**.  
-It was created as one of my first projects to showcase my skills and to start building my **web development portfolio**.
+This is my **personal website**, created to introduce myself in a **light and authentic way**, while showcasing my first steps as a **Web Developer**.  
+It’s one of my first projects and marks the beginning of my **Full-Stack development journey**.
 
 ---
 
 ## 🛠️ Technologies Used
-- HTML5  
-- CSS3  
-- Media Queries (for responsive design)  
+- **HTML5**
+- **CSS3**
+- **Media Queries** (responsive design)
 
 ---
 
-## 🎯 Project Goal
-- Present a **short introduction about myself**  
-- Show that I am **growing and learning as a web development professional**  
-- Practice **front-end development skills** including responsive design  
+## 🎯 Project Goals
+- Present a brief **introduction about who I am and what I do**
+- Demonstrate my ability to build **responsive and visually clean layouts**
+- Serve as the **foundation of my professional portfolio** as I transition into the tech field
 
 ---
 
 ## 💡 Highlights
-- Simple, clean, and easy-to-navigate layout  
-- Light and informal tone to reflect personality  
-- Fully responsive, working well on different devices  
-- Early-stage portfolio project demonstrating **HTML, CSS, and responsive design**  
+- Simple and accessible structure  
+- Fully responsive and adaptable across devices  
+- Written with a focus on **semantic HTML** and **organized CSS**  
+- Represents my early practice in **front-end development**
+
+---
+
+## 🔧 Next Steps
+- Add **JavaScript interactivity**  
+- Include links to future **projects and back-end work**
 
 ---
 
 ## 👨‍💻 Developed by
 **Cairo Estrella de Oliveira**  
-[LinkedIn](https://www.linkedin.com/in/cairo-estrella-de-oliveira-167a57100/) | [GitHub](https://github.com/Cairooo)
+[LinkedIn](https://www.linkedin.com/in/cairo-estrella-de-oliveira-167a57100/) • [GitHub](https://github.com/Cairooo)
