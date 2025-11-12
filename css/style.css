@@ -1,0 +1,263 @@
+body {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-family: "Bricolage Grotesque";
+  overflow-x: hidden;
+}
+
+.top-container {
+  background-color: black;
+  padding-top: 10px;
+  height: 80vh;
+}
+
+.title-text {
+  position: relative;
+  top: 7rem;
+  color: white;
+}
+
+.title-text h1 {
+  font-family: "Dancing Script" !important;
+  font-size: 60px;
+}
+
+.title-text h2 {
+  font-family: "Cinzel" !important;
+  font-size: 60px;
+}
+
+.bonfire {
+  position: relative !important;
+  top: 60px !important;
+}
+
+.middle-container {
+  padding: 100px 0;
+}
+
+.my-photo {
+  height: 200px;
+  border-radius: 50%;
+}
+
+p {
+  line-height: 2;
+}
+
+h3 {
+  margin: 40px 0;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+
+.intro {
+  width: 30%;
+  margin: auto;
+  font-size: 18px;
+}
+
+hr {
+  border: dotted #9cafaa 4px;
+  width: 4%;
+  border-bottom: none;
+  margin: 100px auto;
+}
+
+h4 {
+  text-transform: uppercase;
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  grid-template-rows: repeat(1, 1fr);
+  width: 50%;
+  margin: 100px auto 0 auto;
+  text-align: left;
+  row-gap: 2rem;
+}
+
+.Matrix img {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+}
+
+.Nemesis img {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+}
+
+.group p {
+  font-size: 18px;
+}
+
+.bottom-container {
+  background-color: black;
+  padding: 50px 0 20px;
+}
+
+.contact-me p {
+  margin: 40px auto 60px;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.btn {
+  background-color: black;
+  color: #ff8040;
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 23px;
+}
+
+.bottom-container p {
+  color: #ff8040;
+  font-size: 0.75rem;
+  padding: 20px 0;
+}
+
+.footer-link {
+  color: #ff8040;
+  text-decoration: none;
+  font-family: "Bricolage Grotesque";
+}
+
+a:hover {
+  background-color: #ff8040;
+  color: white;
+  transition: 0.3s ease;
+}
+
+@media (max-width: 410px) {
+  .title-text {
+    position: relative !important;
+    top: 7rem !important;
+    color: white;
+  }
+  .title-text h1 {
+    font-family: "Dancing Script" !important;
+    font-size: 30px !important;
+  }
+  .title-text h2 {
+    font-family: "Cinzel" !important;
+    font-size: 30px !important;
+  }
+  .bonfire {
+    height: 80px;
+    position: relative !important;
+    top: 10px !important;
+  }
+  .parent {
+    display: block;
+  }
+  .Matrix {
+    position: relative;
+    right: 10px;
+  }
+  .Matrix img {
+    margin-bottom: 40px;
+  }
+  .Nemesis {
+    position: relative;
+    right: 10px;
+  }
+  .Nemesis img {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+  .contact-me p {
+    margin: 40px auto 60px;
+    font-size: 14px;
+    text-transform: uppercase;
+  }
+}
+
+@media (min-width: 411px) and (max-width: 767px) {
+  .title-text {
+    position: relative !important;
+    top: 3rem !important;
+    color: white;
+  }
+  .title-text h2 {
+    font-size: 25px;
+  }
+  .bonfire {
+    position: relative !important;
+    top: -1rem !important;
+    height: 150px;
+  }
+  .intro {
+    width: 50%;
+    margin: auto;
+    font-size: 18px;
+  }
+  .parent {
+    display: block;
+  }
+  .Matrix img {
+    position: relative;
+    left: 10px;
+    bottom: 40px;
+  }
+  .Nemesis img {
+    position: relative;
+    left: 10px;
+    bottom: 10px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+  }
+  .group h4 {
+    text-align: center;
+    font-size: 35px;
+  }
+  .group p {
+    text-align: center;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .title-text h2 {
+    font-size: 30px;
+  }
+  .bonfire {
+    position: relative !important;
+    top: -10px !important;
+    height: 100px;
+  }
+
+  .parent {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    grid-template-rows: repeat(1, 1fr);
+    width: 55%;
+    margin: 100px auto 0 auto;
+    text-align: left;
+    row-gap: 2rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .title-text h2 {
+    font-size: 30px;
+  }
+  .bonfire {
+    position: relative !important;
+    top: -10px !important;
+    height: 140px;
+  }
+
+  .parent {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    grid-template-rows: repeat(1, 1fr);
+    width: 55%;
+    margin: 100px auto 0 auto;
+    text-align: left;
+    row-gap: 2rem;
+  }
+}
